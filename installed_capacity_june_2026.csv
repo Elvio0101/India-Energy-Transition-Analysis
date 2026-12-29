@@ -1,0 +1,8 @@
+source,capacity_mw,group
+Coal,224158,fossil
+"Lignite, gas and diesel",27331,fossil
+Solar,162152,non-fossil
+Wind,57443,non-fossil
+Hydro (incl. pumped storage),52065,non-fossil
+"Biomass, waste-to-energy, small hydro",16929,non-fossil
+Nuclear,8780,non-fossil
